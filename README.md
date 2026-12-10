@@ -6,6 +6,10 @@ SkillRadar is a career readiness and skill development platform designed to help
 
 🌐 **Live Demo:** https://skillradar-ashen.vercel.app/
 
+## 🖥️ Project Screenshot
+
+![SkillRadar Homepage](screenshots/homepage.png)
+
 ---
 
 ## 🎯 Project Overview
@@ -92,6 +96,7 @@ To help students become career-ready by connecting their learning journey with i
 ## 👨‍💻 Developer
 
 **Madesh S.**
+
 ---
 
 ⭐ If you find SkillRadar interesting, consider giving this repository a star!
