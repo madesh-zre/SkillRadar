@@ -102,10 +102,6 @@ To help students become career-ready by connecting their learning journey with i
 
 **Madesh S.**
 
-GitHub: [madesh-zre](https://github.com/madesh-zre)
-
-Project Repository: [SkillRadar](https://github.com/madesh-zre/SkillRadar)
-
 ---
 
 ⭐ If you find SkillRadar interesting, consider giving this repository a star!
