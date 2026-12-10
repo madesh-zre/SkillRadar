@@ -4,11 +4,15 @@
 
 SkillRadar is a career readiness and skill development platform designed to help students identify their technical skill gaps, set career goals, and follow structured learning roadmaps.
 
-🌐 **Live Demo:** https://skillradar-ashen.vercel.app/
+🌐 **Live Demo:** [https://skillradar-ashen.vercel.app/](https://skillradar-ashen.vercel.app/)
+
+---
 
 ## 🖥️ Project Screenshot
 
-![SkillRadar Homepage](screenshots/homepage.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/madesh-zre/SkillRadar/main/homepage.png" alt="SkillRadar Homepage" width="100%">
+</p>
 
 ---
 
@@ -83,6 +87,7 @@ SkillRadar/
 │   ├── App.css
 │   ├── index.css
 │   └── main.tsx
+├── homepage.png
 ├── index.html
 ├── package.json
 ├── package-lock.json
@@ -96,6 +101,10 @@ To help students become career-ready by connecting their learning journey with i
 ## 👨‍💻 Developer
 
 **Madesh S.**
+
+GitHub: [madesh-zre](https://github.com/madesh-zre)
+
+Project Repository: [SkillRadar](https://github.com/madesh-zre/SkillRadar)
 
 ---
 
