@@ -2,57 +2,41 @@
 
 **Discover your skills. Identify your gaps. Build your future.**
 
-SkillRadar is a web-based career readiness and skill development platform designed to help students understand their current skills, identify areas for improvement, and work towards their career goals through structured learning.
+SkillRadar is a career readiness and skill development platform designed to help students identify their technical skill gaps, set career goals, and follow structured learning roadmaps.
 
-🌐 **Live Website:** https://skillradar-ashen.vercel.app/
-
-📂 **GitHub Repository:** https://github.com/madesh-zre/SkillRadar
+🌐 **Live Demo:** https://skillradar-ashen.vercel.app/
 
 ---
 
 ## 🎯 Project Overview
 
-Many students struggle to understand which technical skills are required for their desired careers and how to prepare for industry expectations.
+Many students struggle to understand which technical skills are required for their desired careers.
 
-SkillRadar aims to bridge this gap by providing a structured approach to career planning and skill development.
-
-The platform is being developed to help students move from learning skills to demonstrating their abilities.
+SkillRadar aims to bridge this gap by helping students understand their current skills, identify areas for improvement, and prepare for industry expectations.
 
 ## ✨ Key Features
 
-The platform is designed around the following capabilities:
-
-- **Student Onboarding:** Create an account and build a student profile.
+- **Student Onboarding:** Create a student profile.
 - **Career Goals:** Define career interests and target roles.
 - **Skill Assessment:** Evaluate existing technical skills.
-- **Skill Gap Analysis:** Identify the difference between current skills and career requirements.
-- **Personalized Learning Roadmap:** Organize learning goals into a structured roadmap.
-- **Progress Tracking:** Monitor learning progress and completed goals.
-- **Skill Proof:** Support students in showcasing evidence of their skills and achievements.
+- **Skill Gap Analysis:** Identify missing skills.
+- **Learning Roadmap:** Follow a structured learning plan.
+- **Progress Tracking:** Monitor learning progress.
+- **Skill Proof:** Showcase skills and achievements.
 
 *Features are being developed and integrated progressively.*
 
 ## 🛠️ Technology Stack
 
-### Frontend
 - React.js
 - TypeScript
 - HTML5
 - CSS3
-
-### Build Tool
 - Vite
-
-### Version Control
-- Git
-- GitHub
-
-### Deployment
+- Git & GitHub
 - Vercel
 
-## 💻 Run the Project Locally
-
-Follow these steps to run SkillRadar on your computer.
+## 💻 Run Locally
 
 **1. Clone the repository**
 
@@ -60,7 +44,7 @@ Follow these steps to run SkillRadar on your computer.
 git clone https://github.com/madesh-zre/SkillRadar.git
 ```
 
-**2. Navigate into the project folder**
+**2. Navigate to the project**
 
 ```bash
 cd SkillRadar
@@ -78,55 +62,38 @@ npm install
 npm run dev
 ```
 
-**5. Create a production build**
+**5. Build for production**
 
 ```bash
 npm run build
 ```
 
-Open the local URL displayed in your terminal to view the application.
-
 ## 📁 Project Structure
 
 ```text
 SkillRadar/
-│
 ├── public/
-│
 ├── src/
 │   ├── assets/
 │   ├── App.tsx
 │   ├── App.css
 │   ├── index.css
 │   └── main.tsx
-│
 ├── index.html
 ├── package.json
 ├── package-lock.json
-├── tsconfig.json
 └── vite.config.ts
 ```
 
-## 🌍 Live Deployment
-
-SkillRadar is deployed using Vercel.
-
-**Live Application:** https://skillradar-ashen.vercel.app/
-
 ## 🎯 Project Goal
 
-The goal of SkillRadar is to help students become more career-ready by connecting their learning journey with the skills expected in the industry.
-
-Instead of learning technologies without direction, students should be able to understand what to learn, why to learn it, and how to demonstrate what they know.
+To help students become career-ready by connecting their learning journey with industry-required skills.
 
 ## 👨‍💻 Developer
 
 **Madesh S.**
-
-GitHub: https://github.com/madesh-zre
-
 ---
 
-⭐ If you find this project interesting, consider giving the repository a star!
+⭐ If you find SkillRadar interesting, consider giving this repository a star!
 
 **SkillRadar – Turn Your Skills Into Your Future.**
